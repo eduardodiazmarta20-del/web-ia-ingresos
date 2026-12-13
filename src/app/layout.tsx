@@ -50,6 +50,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           />
         ) : null}
         {children}
+        <a
+          href="https://wa.me/message/AN7UQA2LU2B6H1"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Escribir por WhatsApp a Edu Diaz"
+          className="fixed bottom-5 right-5 z-50 rounded-full bg-[#25D366] px-5 py-3 text-sm font-semibold text-white shadow-lg hover:bg-[#1ebe5b]"
+        >
+          WhatsApp
+        </a>
       </body>
     </html>
   );

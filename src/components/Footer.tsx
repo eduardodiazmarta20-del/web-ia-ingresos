@@ -14,6 +14,9 @@ export function Footer() {
             <a href="/politica-privacidad">Privacidad</a>
             <a href="/cookies">Cookies</a>
             <a href="/aviso-legal">Aviso legal</a>
+            <a href="https://wa.me/message/AN7UQA2LU2B6H1" target="_blank" rel="noopener noreferrer">
+              Contacto por WhatsApp
+            </a>
           </div>
         </div>
         <div>
